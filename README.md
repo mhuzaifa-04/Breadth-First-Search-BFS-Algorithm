@@ -15,4 +15,4 @@ Graphs can be represented in two common ways:
 1. **Adjacency Matrix** → 2D array representation.  
 2. **Adjacency List** → Array of linked lists or dynamic arrays.
 
-Example graph:  
+
